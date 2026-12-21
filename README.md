@@ -1,0 +1,49 @@
+# SociaVault skills
+
+[![skills.sh](https://skills.sh/b/sociavault/skills)](https://skills.sh/sociavault/skills)
+
+[Agent Skills](https://agentskills.io) for [SociaVault](https://sociavault.com), the API for public
+social media data from 25+ platforms: TikTok, Instagram, YouTube, X, Facebook, LinkedIn, Reddit,
+Threads, Pinterest, Snapchat and more. A skill teaches your coding agent how to do a task well, so it
+calls the right endpoint the first time instead of guessing.
+
+## Install
+
+```bash
+npx skills add sociavault/skills
+```
+
+Then give your agent your API key. Export it in the terminal you start the agent from, or add it to
+the agent's environment settings:
+
+```bash
+export SOCIAVAULT_API_KEY="sk_live_..."
+```
+
+No key yet? [Sign up](https://sociavault.com/signup) and copy it from your dashboard. New accounts
+get 50 free credits, and most requests cost 1 credit.
+
+Using the [SociaVault MCP server](https://docs.sociavault.com/mcp-server)? The skills use its tools
+when they're available.
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [sociavault-api](skills/sociavault-api/SKILL.md) | Finds the right endpoint for a task and fills its parameters, pages through long lists, keeps track of credits and reads errors, for every endpoint in the docs. |
+
+More skills are on the way.
+
+## Kept in line with the docs
+
+The endpoint references in [`skills/sociavault-api/references/`](skills/sociavault-api/references/)
+are generated from the [API docs](https://docs.sociavault.com) by
+[`tools/build-api-references.mjs`](tools/build-api-references.mjs). To rebuild them:
+
+```bash
+node tools/build-api-references.mjs
+```
+
+## License
+
+[MIT](LICENSE)
