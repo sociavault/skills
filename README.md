@@ -32,7 +32,7 @@ when they're available.
 |---|---|
 | [sociavault-api](skills/sociavault-api/SKILL.md) | Finds the right endpoint for a task and fills its parameters, pages through long lists, keeps track of credits and reads errors, for every endpoint in the docs. |
 
-More skills are on the way.
+More skills are on the way. Browse them at [sociavault.com/skills](https://sociavault.com/skills), and read the setup in the [docs](https://docs.sociavault.com/agent-skills).
 
 ## Kept in line with the docs
 
