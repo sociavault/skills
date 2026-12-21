@@ -41,6 +41,7 @@ when they're available.
 | [influencer-shortlist](skills/influencer-shortlist/SKILL.md) | Turns a campaign brief into a checkable creator shortlist: searches on TikTok, YouTube and Threads, then fit with evidence, usual views, views for its size, reactions, pace, brand safety and a public contact route, with a CSV. |
 | [trend-finder](skills/trend-finder/SKILL.md) | Finds the trends worth acting on in a niche across TikTok, YouTube, Threads, Reddit, Pinterest and GitHub: topics, formats, sounds and hashtags several creators use this week, ranked and labeled rising, peaking or fading, with ideas and examples. |
 | [social-listening](skills/social-listening/SKILL.md) | Sums up what people say about a brand, product or topic across Reddit, X, TikTok, YouTube, LinkedIn, Threads and Google results: sentiment per platform, themes with quotes, share of voice against competitors, risks and opportunities. |
+| [demand-research](skills/demand-research/SKILL.md) | Tests whether people want a product or idea from posts, comments and TikTok Shop reviews: pains, workarounds, alternatives, triggers, objections and signs people would pay, with a demand verdict, their exact words and tests to run. |
 
 More skills are on the way. Browse them at [sociavault.com/skills](https://sociavault.com/skills), and read the setup in the [docs](https://docs.sociavault.com/agent-skills).
 
