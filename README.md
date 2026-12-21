@@ -33,6 +33,7 @@ when they're available.
 | [sociavault-api](skills/sociavault-api/SKILL.md) | Finds the right endpoint for a task and fills its parameters, pages through long lists, keeps track of credits and reads errors, for every endpoint in the docs. |
 | [outlier-finder](skills/outlier-finder/SKILL.md) | Finds the posts that beat an account's own usual on TikTok, Instagram, YouTube, X, Facebook, Threads, Bluesky, Telegram, Truth Social, Kwai and Twitch, and works out what the winners have in common. |
 | [transcript-to-brief](skills/transcript-to-brief/SKILL.md) | Turns public videos from TikTok, Instagram, YouTube, X, Facebook, LinkedIn, Reddit and Kick, and Facebook video ads, into a sourced brief: what each video says, openings word for word, claims to check, themes, disagreements and original angles. |
+| [comment-insights](skills/comment-insights/SKILL.md) | Mines the comments on TikTok, Instagram, YouTube, X, Facebook, Reddit and Snapchat Spotlight posts for questions, objections, pains, requests and buying signals, with counts, likes and word-for-word quotes, then turns them into ideas for your goal. |
 
 More skills are on the way. Browse them at [sociavault.com/skills](https://sociavault.com/skills), and read the setup in the [docs](https://docs.sociavault.com/agent-skills).
 
