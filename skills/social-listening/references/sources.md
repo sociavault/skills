@@ -31,7 +31,8 @@ send `data.cursor` as `cursor`.
   `https://x.com/<handle>/status/<rest_id>`.
 - A page can hold only a few posts, especially with `Latest`. For the next page, send
   `data.next_cursor` as `cursor`.
-- The brand's own posts come back too: drop the ones whose handle is the brand's.
+- X's search operators work in `query`: `-from:<handle>` leaves out the brand's own posts, and
+  `from:`, `lang:` and quoted phrases work too. Otherwise drop the brand's posts by their handle.
 
 ## LinkedIn
 
