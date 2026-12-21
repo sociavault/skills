@@ -42,6 +42,7 @@ when they're available.
 | [trend-finder](skills/trend-finder/SKILL.md) | Finds the trends worth acting on in a niche across TikTok, YouTube, Threads, Reddit, Pinterest and GitHub: topics, formats, sounds and hashtags several creators use this week, ranked and labeled rising, peaking or fading, with ideas and examples. |
 | [social-listening](skills/social-listening/SKILL.md) | Sums up what people say about a brand, product or topic across Reddit, X, TikTok, YouTube, LinkedIn, Threads and Google results: sentiment per platform, themes with quotes, share of voice against competitors, risks and opportunities. |
 | [demand-research](skills/demand-research/SKILL.md) | Tests whether people want a product or idea from posts, comments and TikTok Shop reviews: pains, workarounds, alternatives, triggers, objections and signs people would pay, with a demand verdict, their exact words and tests to run. |
+| [content-repurposer](skills/content-repurposer/SKILL.md) | Turns videos, posts and transcripts that already performed into LinkedIn posts, X threads, Threads posts, short-video scripts, newsletter sections and blog outlines in your voice, within each platform's limits, with clip times. |
 
 More skills are on the way. Browse them at [sociavault.com/skills](https://sociavault.com/skills), and read the setup in the [docs](https://docs.sociavault.com/agent-skills).
 
