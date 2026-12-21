@@ -44,6 +44,7 @@ when they're available.
 | [demand-research](skills/demand-research/SKILL.md) | Tests whether people want a product or idea from posts, comments and TikTok Shop reviews: pains, workarounds, alternatives, triggers, objections and signs people would pay, with a demand verdict, their exact words and tests to run. |
 | [content-repurposer](skills/content-repurposer/SKILL.md) | Turns videos, posts and transcripts that already performed into LinkedIn posts, X threads, Threads posts, short-video scripts, newsletter sections and blog outlines in your voice, within each platform's limits, with clip times. |
 | [creator-contact-finder](skills/creator-contact-finder/SKILL.md) | Finds the public ways to reach a creator or brand for business: emails, booking links, managers and websites from bios, business fields and link-in-bio pages on seven platforms, each with its source, as a table and CSV. |
+| [telegram-channel-check](skills/telegram-channel-check/SKILL.md) | Checks a public Telegram channel before you buy an ad: what share of subscribers see a post against 190 benchmark channels of the same size and pace, signs of bought subscribers or views, likely reach and cost per 1,000 views. |
 
 More skills are on the way. Browse them at [sociavault.com/skills](https://sociavault.com/skills), and read the setup in the [docs](https://docs.sociavault.com/agent-skills).
 
