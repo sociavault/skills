@@ -54,9 +54,3 @@ Searches that turn a brief into candidates, and the public contact fields. Every
 - Any platform: an email written in the bio, and the bio link. Read link-in-bio pages with the
   `creator-teardown` skill's `references/link-in-bio.md`.
 - TikTok's profile has no email field, so use the bio and its link.
-
-## Audience by country
-
-`GET /v1/scrape/tiktok/demographics` (MCP tool `tiktok_demographics`) with `handle` gives a TikTok
-creator's audience by country in `data.audienceLocations` (each with `country` and `percentage`).
-It costs 26 credits, so use it only for finalists and with the user's agreement.

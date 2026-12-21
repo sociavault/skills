@@ -119,8 +119,8 @@ creator,platform,profile_url,followers,usual_views,for_its_size,posts_per_week,f
 
 ## 7. Say what the data can't show
 
-- Audience demographics aren't public on most platforms. TikTok's audience-by-country report
-  exists but costs 26 credits a creator, so offer it for finalists only.
+- A creator's audience (country, age, gender) isn't public, so the shortlist doesn't claim it.
+  The language of their posts and comments is the best public hint.
 - Bought followers or engagement can't be proven from public data. A usual far below accounts its
   size, or reactions per view far below the others', is a reason to look closer.
 - Public counts change daily, so give the date.
