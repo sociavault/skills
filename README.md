@@ -37,6 +37,7 @@ when they're available.
 | [competitor-research](skills/competitor-research/SKILL.md) | Compares two to eight brands or creators on TikTok, Instagram, YouTube, X, Facebook, Threads, Bluesky, Snapchat and Telegram: followers, pace, formats, the usual per post against accounts their size, outliers and pillars, then the gaps and tests to run. |
 | [ad-library-monitor](skills/ad-library-monitor/SKILL.md) | Saves a baseline of an advertiser's live ads in the Meta, Google, LinkedIn and TikTok ad libraries, then reports what changed on each run: new and stopped ads, rewritten copy, new CTAs or landing pages, and ads running 30+ days. |
 | [ad-teardown](skills/ad-teardown/SKILL.md) | Tears down an advertiser's live ads in the Meta, Google, LinkedIn and TikTok ad libraries: angles, hooks, offers, proof, CTAs and landing pages, which run longest, what's being tested, and five tests to run in reply. |
+| [creator-teardown](skills/creator-teardown/SKILL.md) | Explains why one account works: positioning, pillars and which beat its usual, outliers, series, openings word for word, pace, views for its size and where its bio link sends people, then what to copy and what not to. |
 
 More skills are on the way. Browse them at [sociavault.com/skills](https://sociavault.com/skills), and read the setup in the [docs](https://docs.sociavault.com/agent-skills).
 
